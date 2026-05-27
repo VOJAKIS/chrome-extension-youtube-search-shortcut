@@ -1,8 +1,9 @@
 # YouTube Search Focus Shortcut Google Chrome Extension
 
-In my case − Google Chrome natively does not support the slash key "/" for focusing the search bar on YouTube.  This extension fixes that problem.
+In my case − Google Chrome natively does not support the slash key `/` for focusing the search bar on YouTube.
+This extension fixes that problem.
 
-Easily focus the search bar on YouTube by using the shortcut "Shift + /".
+Easily focus the search bar on YouTube by using the shortcut `Shift + /`.
 
 <br>
 
