@@ -9,8 +9,9 @@ Easily focus the search bar on YouTube by using the shortcut `Shift + /`.
 
 ## Chrome Extension Webpage
 
-Not accepted, yet.
-<!-- [![chrome extension webpage](images/icon/icon-128.png)](https://chromewebstore.google.com/detail/lkpjooabhleilckgidpbkeanknnnigco?utm_source=item-share-cb) <-- click on image -->
+You can view the extension [here](https://chromewebstore.google.com/detail/fnamcdeilnkchhcchpdfbannodjbefdg?utm_source=item-share-cb), or click on the image below.
+
+[![chrome extension webpage](images/icon/icon-128.png)](https://chromewebstore.google.com/detail/fnamcdeilnkchhcchpdfbannodjbefdg?utm_source=item-share-cb)
 
 <br>
 
